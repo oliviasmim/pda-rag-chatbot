@@ -9,8 +9,8 @@
     "lint": "eslint .",
     "test": "vitest run",
     "test:watch": "vitest",
-    "evals": "tsx scripts/evals.ts",
-    "seed": "tsx scripts/seed.ts",
+    "evals": "echo \"evals chegam no degrau 5\"",
+    "seed": "tsx --env-file-if-exists=.env.local scripts/seed.mts",
     "telas": "node scripts/telas.mjs"
   },
   "dependencies": {
